@@ -28,15 +28,15 @@ author_profile: true
 ## Teaching Experience
 
 * _Whyburn Lecturer and Research Associate_, University of Virginia
-    - SP 2027: MATH 3310 Basic Real Analysis
-    - SP 2027: MATH 3340 Complex Variables with Applications
+    - SP 2027: MATH 3310 Basic Real Analysis (scheduled)
+    - SP 2027: MATH 3340 Complex Variables with Applications (scheduled)
     - FA 2026: MATH 3310: Basic Real Analysis (currently teaching)
      
 ## Teaching During Graduate Studies
 
 * _Graduate Teaching Assistant_, University of Illinois Urbana-Champaign
     - FA 2025: MATH 231 Calculus II, Integral Calculus
-    - SM 2024: MATH 257 Linear Algebra with Computational Applications (NetMath program)
+    - SU 2024: MATH 257 Linear Algebra with Computational Applications (NetMath program)
     - SP 2024: MATH 220 Calculus, Differential Calculus (Head TA) †
     - FA 2023: MATH 221 Calculus I, Differential Calculus †
     - SP 2023: MATH 220 Calculus, Differential Calculus (Head TA) †
