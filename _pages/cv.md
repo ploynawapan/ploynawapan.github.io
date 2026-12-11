@@ -125,6 +125,8 @@ $*$ = ranked as an excellent teacher by students.
   
 ## Invited Talks
 
+* Quebec-Vermont Number Theory Seminar (QVNTS), Montreal, Canada, April 2027. †
+* Mahidol University International College Mathematics Seminar, Nakhon Pathom, Thailand, Jan 2027. †
 * University of Virginia Ramanujan-Serre Seminar, Charlottesville, VA, Sep 2026.
 * Kansas State University Number Theory Seminar, Manhattan, KS, Feb 2026. 
 * JMM: AMS Special Session on Recent Trends in Analytic Number Theory, Washington, DC, Jan 2026.  
@@ -157,6 +159,7 @@ $*$ = ranked as an excellent teacher by students.
 
 ## Workshops and Conferences Attended
 
+* Feb 2027: SIM, The Quasi-Riemann Hypothesis: From Proof to Understanding, IPAM, Los Angeles, CA †
 * Oct 2026: PANTS XLI, Palmetto Number Theory Series, Atlanta, GA.
 * Jun 2026: WIN7, Women in Numbers 7, Banff International Research Station, Alberta, Canada 
 * Jan 2026: JMM, Joint Mathematics Meeting, Washington, DC  
