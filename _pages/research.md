@@ -27,7 +27,7 @@ author_profile: true
 
 ## Publications & Preprints
 
-1. Large Values of the Derivatives of Dirichlet $L$-Functions at Their Zeros. [(arXiv)](https://arxiv.org/abs/2612.27845)
+1. Large Values of the Derivatives of Dirichlet $L$-Functions at Their Zeros. [(arXiv)](https://arxiv.org/abs/2612.27845)<br />
    (With Justine Dell, Amita Malik, and Akshaa Vatwani) 
 
 2. The $\theta = \infty$ Conjecture and the Riemann Hypothesis for Automorphic $L$-functions. [(arXiv)](https://arxiv.org/abs/2605.24363)  
