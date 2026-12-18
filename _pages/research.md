@@ -27,10 +27,13 @@ author_profile: true
 
 ## Publications & Preprints
 
-1. The $\theta = \infty$ Conjecture and the Riemann Hypothesis for Automorphic $L$-functions. [(arXiv)](https://arxiv.org/abs/2605.24363)  
+1. Large Values of the Derivatives of Dirichlet $L$-Functions at Their Zeros. [(arXiv)](https://arxiv.org/abs/2612.27845)
+   (With Justine Dell, Amita Malik, and Akshaa Vatwani) 
+
+2. The $\theta = \infty$ Conjecture and the Riemann Hypothesis for Automorphic $L$-functions. [(arXiv)](https://arxiv.org/abs/2605.24363)  
    (With Anji Dong and Alexandru Zaharescu, submitted 2026) 
 
-2. Zeros of Polynomials in Derivatives of Automorphic $L$-functions. [(arXiv)](https://arxiv.org/abs/2512.22451)[(DOI)](https://doi.org/10.1112/mtk.70120)<br />
+3. Zeros of Polynomials in Derivatives of Automorphic $L$-functions. [(arXiv)](https://arxiv.org/abs/2512.22451)[(DOI)](https://doi.org/10.1112/mtk.70120)<br />
    (With Anji Dong and Alexandru Zaharescu) *Mathematika* 72, e70120 (2026).<br />
    Corrigendum: Mathematika 73, e70136 (2027). [(DOI)](https://doi.org/10.1112/mtk.70120)
 
